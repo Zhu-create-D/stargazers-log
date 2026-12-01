@@ -1,0 +1,20 @@
+[
+  {
+    "repository": "octocat/Spoon-Knife",
+    "url": "https://github.com/octocat/Spoon-Knife",
+    "description": "A hands-on example repository for learning how GitHub works.",
+    "starred_at": "2026-11-28T18:30:00Z"
+  },
+  {
+    "repository": "github/docs",
+    "url": "https://github.com/github/docs",
+    "description": "The open-source documentation for GitHub.",
+    "starred_at": "2026-11-26T14:15:00Z"
+  },
+  {
+    "repository": "firstcontributions/first-contributions",
+    "url": "https://github.com/firstcontributions/first-contributions",
+    "description": "A step-by-step guide that helps people make their first contribution.",
+    "starred_at": "2026-11-20T09:45:00Z"
+  }
+]

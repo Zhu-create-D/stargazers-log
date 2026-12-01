@@ -2,10 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Stargazers log</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <h1>Stargazers log</h1>
-    <p>A log of the repositories I've starred.</p>
+    <p class="intro">A log of the repositories I've starred.</p>
+    <ul id="repository-list" class="repo-list" aria-live="polite" aria-busy="true">
+      <li class="status">Loading starred repositories…</li>
+    </ul>
+    <script src="script.js"></script>
   </body>
 </html>
