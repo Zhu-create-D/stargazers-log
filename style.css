@@ -48,8 +48,15 @@ h1 {
   text-decoration: none;
 }
 
-.repo-card a:hover {
+.repo-card a:hover,
+.repo-card a:focus-visible {
   text-decoration: underline;
+}
+
+.repo-card a:focus-visible {
+  outline: 3px solid #0969da;
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 .repo-card p {
